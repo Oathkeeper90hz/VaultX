@@ -29,6 +29,8 @@ jobs:
             PROJECT_DIR="."
           elif [ -f "VaultX/settings.gradle.kts" ]; then
             PROJECT_DIR="VaultX"
+          elif [ -f "VaultX-v2/settings.gradle.kts" ]; then
+            PROJECT_DIR="VaultX-v2"
           else
             echo "ERROR: settings.gradle.kts not found in repo root or VaultX/"
             ls -la

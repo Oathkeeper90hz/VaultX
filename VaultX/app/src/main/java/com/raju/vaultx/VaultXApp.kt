@@ -57,7 +57,7 @@ class VaultXApp : Application(), ImageLoaderFactory {
                     .build()
             }
             .diskCache {
-                DiskCache.Builder(this)
+                DiskCache.Builder()
                     .directory(File(cacheDir, "coil_thumb_cache"))
                     .maxSizeBytes(80L * 1024L * 1024L)
                     .build()
